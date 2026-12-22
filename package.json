@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node scripts/build-exports.mjs && vite",
     "build": "node scripts/validate-data.mjs && node scripts/build-exports.mjs && tsc -b && vite build",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=ai-curated --branch=main",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "test": "vitest run",
     "validate:data": "node scripts/validate-data.mjs",
@@ -28,6 +29,7 @@
     "tailwindcss": "^4.1.7",
     "typescript": "^5.8.3",
     "vite": "^6.3.5",
-    "vitest": "^3.1.4"
+    "vitest": "^3.1.4",
+    "wrangler": "^4.176.2"
   }
 }
