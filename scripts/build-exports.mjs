@@ -177,6 +177,8 @@ const llmsTxt = `# AI 博主精选画廊 · Personal Agent 公开只读接入说
 > 面向 Meta Muse、小豆、OpenClaw、Claude Code、Codex、n8n 等任意 Personal Agent 的公开只读数据源协议说明（站点内容维护与回写仅限策展人本人仓库权限）。
 
 ## 公开只读端点
+- 远程只读 MCP (Streamable HTTP JSON-RPC 2.0): ${siteUrl}/mcp
+- 一键安装 Agent Skill: \`npx skills add molinknight/ai-creators-vault\`
 - 博主名单真源 (JSON): ${siteUrl}/api/creators.json
 - 已收录高价值情报 (JSON): ${siteUrl}/api/insights.json
 - 多信源话题聚合 (JSON): ${siteUrl}/api/topics.json

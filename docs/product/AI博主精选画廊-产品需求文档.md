@@ -78,7 +78,7 @@
 ### 3.5 全局辅助交互
 
 - **随机探索抽卡（`GachaModal`）**：随机推荐一位活跃信源，支持「再抽一位」或直开档案。
-- **Personal Agent 通用接入弹窗（`AgentGuideModal`）**：纯只读开放，内置对话式 PA（Muse / 小豆）与工作流 / API（n8n / 扣子 / 阅读器）两套一键复制模板；站点回写与 CLI 维护权限收敛在策展人本人仓库内，不对外暴露。
+- **Personal Agent 通用接入弹窗（`AgentGuideModal`）**：纯只读开放，支持 4 种接入模式切换 -- 对话式 PA（Muse / 小豆）、一键安装 Agent Skill（`npx skills add molinknight/ai-creators-vault`）、远程只读 MCP（`https://ai-curated.pages.dev/mcp`）与工作流 / API（n8n / 扣子 / 阅读器）；站点回写与维护权限严格收敛在策展人本人仓库内。
 - **页脚与版权撤稿弹窗（`Footer`）**：极简两行页脚（品牌 + `策展人 molin 𝕏` + `智能体说明文档 · RSS 订阅 · 版权与撤稿` + 精简免责声明）；点击「版权与撤稿」弹出居中轻量弹窗，列明纠错/下架申请要素、24 小时处理时效及 `联系策展人 molin ↗` 按钮。
 
 ---
@@ -136,3 +136,4 @@
 | 2026-12-21 | v1.1 结构与多平台升级 | 拆分 3 大顶栏板块、引入 YouTube/博客/GitHub、新增多信源同事件圆桌与主题清单、信源扩充至 238 位、升级多平台粉丝展示/按平台排序与防重校验、重构 6 段式博主档案抽屉（含反向清单与相似信源） |
 | 2026-12-22 | v1.2 双轨 RSS 与文档体系 | 新增抽屉「近期动态索引」纯标题模块、`npm run sync:rss` 合规拉取脚本、升级 `llms.txt`（FxTwitter RSS + 超额爆款/溯源 + 日周节奏）、页脚改居中撤稿弹窗并全站关联策展人 X、补齐 `AGENTS.md` 与中文命名文档体系并推送至 GitHub |
 | 2026-12-22 | v1.2.1 权限收敛与短域名上线 | 部署至 Cloudflare Pages 短域名 `https://ai-curated.pages.dev`；将对外「Agent 接入」弹窗与 `/llms.txt` 收敛为纯只读接入，回写与维护能力仅保留给策展人本人 |
+| 2026-12-22 | v1.2.2 开放 Skill 与只读 MCP | 新增标准开源技能 `skills/ai-curated-radar/SKILL.md`（一行命令安装）与同域名 Cloudflare Pages Function 远程只读 MCP（`/mcp`，4 个只读检索工具），弹窗升级为 4 模纯只读切换 |

@@ -1,4 +1,14 @@
-import { Bot, Check, Copy, ExternalLink, MessageSquare, Workflow, X } from 'lucide-react';
+import {
+  Bot,
+  Check,
+  Copy,
+  ExternalLink,
+  MessageSquare,
+  Plug,
+  Sparkles,
+  Workflow,
+  X,
+} from 'lucide-react';
 import { useState } from 'react';
 
 interface AgentGuideModalProps {
@@ -7,7 +17,7 @@ interface AgentGuideModalProps {
   onNotify: (msg: string) => void;
 }
 
-type GuideMode = 'chat-pa' | 'workflow';
+type GuideMode = 'chat-pa' | 'skill' | 'mcp' | 'workflow';
 
 export function AgentGuideModal({ open, onClose, onNotify }: AgentGuideModalProps) {
   const [mode, setMode] = useState<GuideMode>('chat-pa');
@@ -34,11 +44,43 @@ export function AgentGuideModal({ open, onClose, onNotify }: AgentGuideModalProp
 4. 价值打分（1-5 分）与筛选规则：只保留 4-5 分高价值内容，重点捕捉「互动远超账号日常均值的超额爆款」；同一事件多人讨论时优先追溯最初一手源头，过滤水贴与纯转发。
 5. 节奏与个人推送：日常将 4-5 分内容按「【领域｜分值】博主名（平台）｜一句话结论｜参考价值｜原文链接」推送给我；每周日额外汇总过去 7 天快速升温的话题趋势，并根据我的反馈动态微调信源权重。`,
     },
+    skill: {
+      label: 'Agent Skill（一键安装）',
+      desc: '适用于 Claude Code、Codex、OpenClaw、Antigravity 等支持 Skill 的 AI 工具，一行命令安装即用',
+      content: `# 1. 一行命令安装 AI Curated Radar 技能（纯只读）
+npx skills add molinknight/ai-creators-vault
+
+# 2. 装好后可直接对你的 AI 说：
+- 「帮我从 AI 博主画廊里找 5 位 AI 编程实战博主」
+- 「拉一下今天的高价值 AI 情报和多信源热议话题」
+- 「按 AI Curated Radar 里的信源，帮我出一份今天的 AI 情报简报」
+
+# Skill 源码地址
+https://github.com/molinknight/ai-creators-vault/blob/main/skills/ai-curated-radar/SKILL.md`,
+    },
+    mcp: {
+      label: '只读远程 MCP（Streamable HTTP）',
+      desc: '适用于 Claude Desktop、Cursor、Antigravity 等支持远程 MCP 的客户端，免鉴权即配即用',
+      content: `{
+  "mcpServers": {
+    "ai-curated": {
+      "url": "${origin}/mcp"
+    }
+  }
+}
+
+# 已开放 4 个只读工具：
+# - search_creators       按领域/平台/等级搜索 238+ 位策展信源
+# - get_high_value_insights 获取 4-5 分高价值情报与多信源热议
+# - list_collections      查看场景化策展主题清单
+# - get_creator_profile   查询单人多平台档案与近期动态索引`,
+    },
     workflow: {
       label: '自动化流 / 订阅（n8n / 扣子 / 阅读器）',
       desc: '适用于 n8n、扣子、Cloudflare Workers、Follow 等工具直接对接公开只读 JSON / RSS',
       content: `# 公开只读数据源（免鉴权、全球 CDN 加速）
 - Agent 说明文档：${origin}/llms.txt
+- 远程只读 MCP：  ${origin}/mcp
 - 博主名单真源：  ${origin}/api/creators.json
 - 已收录精选情报：${origin}/api/insights.json
 - 多信源话题聚合：${origin}/api/topics.json
@@ -91,18 +133,18 @@ export function AgentGuideModal({ open, onClose, onNotify }: AgentGuideModalProp
               Personal Agent 通用接入
             </h2>
             <p className="text-xs text-[var(--text-muted)]">
-              面向 Muse、小豆、OpenClaw、n8n 等任意个人助理开放只读信源与精选情报订阅
+              支持对话式 PA、一键安装 Agent Skill、只读远程 MCP 与 JSON / RSS 订阅
             </p>
           </div>
         </div>
 
         {/* 开放只读机器可读端点 */}
-        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
           {[
+            ['/mcp', '只读远程 MCP'],
             ['/llms.txt', '智能体说明文档'],
             ['/api/creators.json', '博主名单真源'],
             ['/api/insights.json', '已收录精选情报'],
-            ['/api/topics.json', '多信源话题聚合'],
             ['/api/collections.json', '策展主题清单'],
             ['/rss.xml', 'RSS 2.0 订阅源'],
           ].map(([href, sub]) => (
@@ -124,12 +166,12 @@ export function AgentGuideModal({ open, onClose, onNotify }: AgentGuideModalProp
           ))}
         </div>
 
-        {/* 适配模式切换（纯只读双模式） */}
-        <div className="mt-5 grid grid-cols-2 gap-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-1">
+        {/* 适配模式切换（4 种纯只读接入方式） */}
+        <div className="mt-5 grid grid-cols-2 gap-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-subtle)] p-1 sm:grid-cols-4">
           <button
             type="button"
             onClick={() => setMode('chat-pa')}
-            className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+            className={`inline-flex cursor-pointer items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
               mode === 'chat-pa'
                 ? 'bg-[var(--bg-card)] font-semibold text-[var(--text-primary)] shadow-xs'
                 : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
@@ -140,8 +182,32 @@ export function AgentGuideModal({ open, onClose, onNotify }: AgentGuideModalProp
           </button>
           <button
             type="button"
+            onClick={() => setMode('skill')}
+            className={`inline-flex cursor-pointer items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+              mode === 'skill'
+                ? 'bg-[var(--bg-card)] font-semibold text-[var(--text-primary)] shadow-xs'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            <Sparkles className="h-3.5 w-3.5 shrink-0" />
+            <span>Agent Skill</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setMode('mcp')}
+            className={`inline-flex cursor-pointer items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+              mode === 'mcp'
+                ? 'bg-[var(--bg-card)] font-semibold text-[var(--text-primary)] shadow-xs'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            <Plug className="h-3.5 w-3.5 shrink-0" />
+            <span>只读 MCP</span>
+          </button>
+          <button
+            type="button"
             onClick={() => setMode('workflow')}
-            className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+            className={`inline-flex cursor-pointer items-center justify-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
               mode === 'workflow'
                 ? 'bg-[var(--bg-card)] font-semibold text-[var(--text-primary)] shadow-xs'
                 : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'

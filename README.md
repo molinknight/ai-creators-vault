@@ -32,6 +32,16 @@ npm run add:insight -- --dry-run --json '{"creatorId":"AI-001","platform":"x","t
    - **Build output directory**: `dist`
 3. 上线后参考 `docs/AI博主精选画廊-Agent接入指南.md`（或点击页面右上角「Agent 接入」按钮），将站点 `/llms.txt` 与通用指令发给 Muse、小豆或任意 Personal Agent 即可启用定时巡检与回写上墙。
 
+## 外部 Agent 接入（纯只读）
+
+- **线上地址**：https://ai-curated.pages.dev
+- **一行安装 Agent Skill**（Claude Code / Codex / OpenClaw / Antigravity）：
+  ```bash
+  npx skills add molinknight/ai-creators-vault
+  ```
+- **远程只读 MCP 端点**：`https://ai-curated.pages.dev/mcp`（开放 `search_creators`、`get_high_value_insights`、`list_collections`、`get_creator_profile` 4 个只读工具）
+- **公开只读接口**：`/llms.txt`、`/api/creators.json`、`/api/insights.json`、`/api/topics.json`、`/api/collections.json`、`/api/recent-posts.json`、`/rss.xml`
+
 ## 核心项目文档
 
 - 产品详细需求文档：`docs/product/AI博主精选画廊-产品需求文档.md`
