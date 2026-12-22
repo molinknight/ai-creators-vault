@@ -8,7 +8,7 @@
 ## 1. 快速上手（1 分钟了解全局）
 
 1. 先读根目录 [AGENTS.md](../../AGENTS.md) 了解硬性红线与常用命令。
-2. 再读 [docs/product/PRD.md](../product/PRD.md) 掌握全站 3 大板块、抽屉模块、数据模型与双轨巡检机制。
+2. 再读 [AI博主精选画廊-产品需求文档.md](../product/AI博主精选画廊-产品需求文档.md) 掌握全站 3 大板块、抽屉模块、数据模型与双轨巡检机制。
 3. 查当前最新进度与下一步待办，读 [ROADMAP.md](../../ROADMAP.md)。
 
 ## 2. 技术栈与当前快照
@@ -51,7 +51,7 @@
   ```bash
   npm run test && npm run build
   ```
-  同时记得同步更新 `docs/product/PRD.md`（如有功能/规则变更）与 `ROADMAP.md`（如有里程碑变更）。
+  同时记得同步更新 `docs/product/AI博主精选画廊-产品需求文档.md`（如有功能/规则变更）与 `ROADMAP.md`（如有里程碑变更）。
 
 ## 5. 部署上线与 Muse 对接
 

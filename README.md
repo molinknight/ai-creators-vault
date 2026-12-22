@@ -30,4 +30,11 @@ npm run add:insight -- --dry-run --json '{"creatorId":"AI-001","platform":"x","t
 2. 在 Cloudflare Pages 创建项目并连接仓库：
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
-3. 上线后参考 `docs/agent-integration.md`（或点击页面右上角「Agent 接入」按钮），将站点 `/llms.txt` 与通用指令发给 Muse、小豆或任意 Personal Agent 即可启用定时巡检与回写上墙。
+3. 上线后参考 `docs/AI博主精选画廊-Agent接入指南.md`（或点击页面右上角「Agent 接入」按钮），将站点 `/llms.txt` 与通用指令发给 Muse、小豆或任意 Personal Agent 即可启用定时巡检与回写上墙。
+
+## 核心项目文档
+
+- 产品详细需求文档：`docs/product/AI博主精选画廊-产品需求文档.md`
+- 跨 AI 迁移与接手指南：`docs/guides/AI博主精选画廊-跨AI迁移与接手指南.md`
+- Agent 接入指南：`docs/AI博主精选画廊-Agent接入指南.md`
+- Muse 推送提示词：`docs/AI博主精选画廊-Muse推送提示词.md`

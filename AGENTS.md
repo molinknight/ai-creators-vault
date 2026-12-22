@@ -11,12 +11,12 @@
 - `src/hooks/useVaultFilter.ts`：全站检索、多维筛选与上下文感知排序引擎。
 - `src/components/`：核心 UI 模块（`Header`、`HeroSpotlight`、`FilterToolbar`、`CreatorCard`、`CreatorListRow`、`CreatorDrawer`、`TodayBriefing`、`InsightFeed`、`CollectionsView`、`GachaModal`、`AgentGuideModal`、`Footer`）。
 - `scripts/`：数据校验（`validate-data.mjs`）、静态 API/RSS/llms.txt 导出（`build-exports.mjs`）、合规 RSS 纯标题拉取（`sync-rss.mjs`）、X 资料同步（`sync-x-profiles.mjs`）、CSV 导入与情报追加工具。
-- `docs/product/PRD.md`：**现行产品详细需求文档（真源）**。
-- `docs/guides/HANDOFF.md`：跨 AI 迁移与接手指南。
+- `docs/product/AI博主精选画廊-产品需求文档.md`：**现行产品详细需求文档（真源）**。
+- `docs/guides/AI博主精选画廊-跨AI迁移与接手指南.md`：跨 AI 迁移与接手指南。
 
 ## 强制同步约定
 
-- **PRD 同步铁律**：以后每次新增、修改或下线任何产品功能、交互逻辑、数据字段、协议规范或设计规则，**必须同步更新 `docs/product/PRD.md`** 并在文末版本记录中留痕，保持文档与代码严格一致。
+- **PRD 同步铁律**：以后每次新增、修改或下线任何产品功能、交互逻辑、数据字段、协议规范或设计规则，**必须同步更新 `docs/product/AI博主精选画廊-产品需求文档.md`** 并在文末版本记录中留痕，保持文档与代码严格一致。
 - **双主题视觉验收**：所有 UI 改动必须在真实浏览器中同时验收**浅色模式（温润纸白）**与**暗夜模式（纯黑 OLED）**，禁止只凭编译通过判定完成。
 
 ## 产品与设计红线（已定决策，切勿走回头路）

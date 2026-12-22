@@ -16,7 +16,7 @@
 
 ## 最近完成
 
-- `2026-12-22 10:25` 新增抽屉「近期动态索引」纯标题模块、`npm run sync:rss` 合规免费拉取脚本，升级 `/llms.txt` 与 `AgentGuideModal`（FxTwitter RSS + 超额爆款/溯源 + 日周节奏），建立 `AGENTS.md`、`docs/product/PRD.md` 与 `docs/guides/HANDOFF.md`，初始化 Git 并推送至 GitHub。
+- `2026-12-22 10:25` 新增抽屉「近期动态索引」纯标题模块、`npm run sync:rss` 合规免费拉取脚本，升级 `/llms.txt` 与 `AgentGuideModal`（FxTwitter RSS + 超额爆款/溯源 + 日周节奏），建立 `AGENTS.md`、`docs/product/AI博主精选画廊-产品需求文档.md` 与 `docs/guides/AI博主精选画廊-跨AI迁移与接手指南.md`，初始化 Git 并推送至 GitHub。
 - `2026-12-22 00:05` 页脚精简为紧凑两行并将「版权与撤稿」改为居中轻量弹窗，全站策展人名称关联 `https://x.com/MrMervian`。
 - `2026-12-21 23:32` 新增官方 GitHub Octocat SVG Logo、增强「稳定更新」胶囊照片背景对比度、清理公开页面后台巡检口吻文案。
 - `2026-12-21 23:18` 新增 3 家英文一手源（AI News smol.ai、Hugging Face Daily Papers、The Batch）并合并补挂 3 家官网（Artificial Analysis、Arena、Latent Space），信源总数增至 238 位。
