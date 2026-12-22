@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TOPIC-202612-001",
+    "title": "Karpathy 提出「上下文工程（Context Engineering）」引发 AI 工程界热议",
+    "summary": "Andrej Karpathy 发文指出「上下文工程」正在取代「提示词工程」，迅速引发海内外 AI 工程与 Agent 圈集体讨论 -- 从概念原发定义、中文实操拆解到多步 Agent 工程落地，3 位信源围绕同一命题给出了不同维度的注解。",
+    "angles": ["Prompt vs Context 实操对照", "Agent 上下文污染避坑清单"],
+    "domain": "llm-research",
+    "tags": ["上下文工程", "Context Engineering", "Agent 工程"],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": "TOPIC-202612-002",
+    "title": "Anthropic 更新远程 MCP 协议与安全边界：官方规范、安全审视与个人 Agent 实测",
+    "summary": "Anthropic 工程团队发布远程 Streamable HTTP MCP 最佳实践与防注入指南后，独立安全研究者与国内 Agent 评测博主围绕同一套规范展开跟进点评与真实接入测试。",
+    "angles": ["个人 Agent 接外部信源安全红线", "远程 MCP 断连排障实测"],
+    "domain": "tools-agent",
+    "tags": ["MCP", "Agent 安全", "协议落地"],
+    "createdAt": "2026-12-19"
+  }
+]

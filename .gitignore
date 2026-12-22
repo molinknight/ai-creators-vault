@@ -1,0 +1,13 @@
+node_modules
+dist
+.tmp
+.DS_Store
+*.local
+tsconfig.tsbuildinfo
+public/api/creators.json
+public/api/insights.json
+public/api/topics.json
+public/api/collections.json
+public/api/recent-posts.json
+public/rss.xml
+public/llms.txt

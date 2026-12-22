@@ -1,0 +1,102 @@
+[
+  {
+    "id": "COL-01",
+    "scenario": "AI 编程实战",
+    "title": "AI 编程与 Agent 工程必关注 10 人",
+    "subtitle": "从上下文工程定义者到终端 Coding Agent 作者，覆盖日常写代码与多 Agent 协作的最高信噪比源头。",
+    "curatorReason": "只选持续公开一线工程实践、能直接复用成研发工作流与 Prompt/Context 规范的作者与官方团队，不收泛泛而谈的资讯搬运号。",
+    "creatorIds": [
+      "AI-001",
+      "AI-023",
+      "AI-004",
+      "AI-002",
+      "AI-011",
+      "AI-020",
+      "AI-017",
+      "AI-024",
+      "AI-026",
+      "AI-008"
+    ],
+    "tags": ["AI 编程", "Coding Agent", "上下文工程"]
+  },
+  {
+    "id": "COL-02",
+    "scenario": "出海搞钱 & 投资",
+    "title": "AI 出海、独立变现与一线投资视野",
+    "subtitle": "兼具硅谷顶级投资人的周期判断与个人开发者/出海站长的真实美金流水复盘。",
+    "curatorReason": "把宏观周期判断（Elad Gil / Sarah Guo / 曲凯）和落地现金流打法（哥飞 / Pieter Levels / Marc Lou / Danny Postma）配成一套完整商业雷达。",
+    "creatorIds": [
+      "AI-037",
+      "AI-040",
+      "AI-021",
+      "AI-038",
+      "AI-039",
+      "AI-041",
+      "AI-042",
+      "AI-006",
+      "AI-034",
+      "AI-035"
+    ],
+    "tags": ["出海搞钱", "独立变现", "AI 投资"]
+  },
+  {
+    "id": "COL-03",
+    "scenario": "一手官方源",
+    "title": "顶级 AI 实验室与权威评测机构合集",
+    "subtitle": "跳过二手解读与营销号噪音，直接追踪模型发布、安全通报、盲测榜单与推理价格的一手源头。",
+    "curatorReason": "覆盖全球核心底座实验室（OpenAI / Anthropic / DeepMind / DeepSeek）与独立客观评测基准（LMArena / Artificial Analysis / ARC Prize / OpenRouter）。",
+    "creatorIds": [
+      "AI-007",
+      "AI-008",
+      "AI-009",
+      "AI-010",
+      "AI-011",
+      "AI-012",
+      "AI-152",
+      "AI-153",
+      "AI-154",
+      "AI-155"
+    ],
+    "tags": ["官方发布", "权威榜单", "零二手噪音"]
+  },
+  {
+    "id": "COL-04",
+    "scenario": "产品经理 & 独立开发",
+    "title": "产品经理与独立开发者的 AI 视野清单",
+    "subtitle": "聚焦 AI 交互范式、冷启动增长、原型验证与从 0 到 1 跑通真实产品的实战派。",
+    "curatorReason": "专门为互联网产品人筛选，兼顾海外极客产品美学与国内即刻/中文圈真实产品落地语境。",
+    "creatorIds": [
+      "AI-003",
+      "AI-013",
+      "AI-006",
+      "AI-021",
+      "AI-028",
+      "AI-029",
+      "AI-032",
+      "AI-033",
+      "AI-031",
+      "AI-024"
+    ],
+    "tags": ["产品设计", "独立开发", "增长闭环"]
+  },
+  {
+    "id": "COL-05",
+    "scenario": "中文高信噪比",
+    "title": "中文 AI 自媒体与一手实测精选",
+    "subtitle": "国内最具原创深度与一手实测习惯的中文 AI 创作者，适合日常刷趋势、找选题与看工具横评。",
+    "curatorReason": "剔除情绪焦虑与标题党，保留长期亲自上手测试新模型、拆解 Prompt 与输出结构化中文长文的创作者。",
+    "creatorIds": [
+      "AI-002",
+      "AI-003",
+      "AI-005",
+      "AI-014",
+      "AI-016",
+      "AI-015",
+      "AI-013",
+      "AI-030",
+      "AI-032",
+      "AI-033"
+    ],
+    "tags": ["中文精选", "一手实测", "自媒体选题"]
+  }
+]

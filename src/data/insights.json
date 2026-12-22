@@ -1,0 +1,441 @@
+[
+  {
+    "id": "INS-20261220-024",
+    "creatorId": "AI-179",
+    "platform": "blog",
+    "title": "Berkeley RDI 实测：AI 智能体可仅凭补丁二进制差异自动生成 PHP2Shell 远程漏洞利用",
+    "summary": "Berkeley RDI 以真实 CVE 漏洞为受控基准，量化测试了主流 AI 智能体在无源码条件下从补丁差异反推并生成可用 Exploit 的耗时与成功率，揭示补丁发布窗口期的新安全挑战。",
+    "whyItMatters": "一手学术实验室发布的硬核安全实证，提醒工程团队缩短补丁上线窗口并重视 Agent 自动化攻防。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "AI 安全",
+      "Agent 攻防",
+      "一手论文博客"
+    ],
+    "sourceUrl": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell",
+    "publishedAt": "2026-12-20T20:10:00+08:00",
+    "curatedAt": "2026-12-21"
+  },
+  {
+    "id": "INS-20261220-023",
+    "creatorId": "AI-177",
+    "topicId": "TOPIC-202612-001",
+    "platform": "youtube",
+    "title": "Latent Space 深度视频圆桌：拆解 Karpathy「上下文工程」在生产级 Coding Agent 中的 4 个核心模式",
+    "summary": "Latent Space 结合 Karpathy 引发的 Context Engineering 讨论，用 40 分钟深度拆解了上下文压缩、工具返回裁剪、子 Agent 记忆隔离与状态检查点 4 套可落地工程模式。",
+    "whyItMatters": "直接把 Karpathy 的理念补全成可对照落地的视频级工程案例，省去自己摸索上下文失控的试错成本。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "上下文工程",
+      "YouTube 深谈",
+      "Agent 架构"
+    ],
+    "sourceUrl": "https://www.youtube.com/@LatentSpaceTV",
+    "publishedAt": "2026-12-20T19:20:00+08:00",
+    "curatedAt": "2026-12-21"
+  },
+  {
+    "id": "INS-20261220-016",
+    "creatorId": "AI-037",
+    "platform": "x",
+    "title": "AI 出海「小果园」实战复盘：如何用新词挖掘 + AI 建站跑出稳定美金现金流",
+    "summary": "哥飞拆解了近期社群内多个从 0 到月入数千美金的出海 AI 工具站打法：紧盯海外搜索趋势新词，用 AI 编程 48 小时上线最小可用工具页，靠精准长尾 SEO 获取自然付费流量。",
+    "whyItMatters": "对想做 AI 副业与出海独立站的产品人，提供了可直接照抄的选品、上线与变现路径。",
+    "score": 5,
+    "domain": "ai-business",
+    "tags": [
+      "出海搞钱",
+      "SEO 选品",
+      "AI 工具站"
+    ],
+    "sourceUrl": "https://x.com/gefei55",
+    "publishedAt": "2026-12-20T15:20:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261220-017",
+    "creatorId": "AI-040",
+    "platform": "x",
+    "title": "AI 投资周期观察：当底座模型持续降价，真正的超额利润正流向「工作流深度嵌入」应用",
+    "summary": "Elad Gil 结合近期多起头部 AI 创业公司营收增速指出，单纯的模型套壳估值正在压缩，而能接管垂直行业高频工作流（编程、法务、财务、内容运营）的产品正呈现罕见的现金流效率。",
+    "whyItMatters": "无论是个人二级市场投资参考，还是自己选 AI 产品创业方向，都是极高价值的周期判断。",
+    "score": 5,
+    "domain": "ai-business",
+    "tags": [
+      "AI 投资",
+      "行业周期",
+      "应用层护城河"
+    ],
+    "sourceUrl": "https://x.com/eladgil",
+    "publishedAt": "2026-12-20T13:10:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261219-018",
+    "creatorId": "AI-038",
+    "platform": "x",
+    "title": "单人开发者 7 天验证 AI 副业需求：先发落地页与演示视频，收到第一笔付费再补全后台",
+    "summary": "Marc Lou 分享了高频发布微型 AI 产品的铁律：把精力压在核心痛点演示与 Stripe 支付闭环，公开构建过程本身就是最好的冷启动流量来源。",
+    "whyItMatters": "打破产品人「想太久、做太重」的完美主义陷阱，大幅降低 AI 副业试错成本。",
+    "score": 4,
+    "domain": "ai-business",
+    "tags": [
+      "独立变现",
+      "副业冷启动",
+      "Build in Public"
+    ],
+    "sourceUrl": "https://x.com/marc_louvion",
+    "publishedAt": "2026-12-19T23:05:00+08:00",
+    "curatedAt": "2026-12-19"
+  },
+  {
+    "id": "INS-20261220-001",
+    "creatorId": "AI-001",
+    "topicId": "TOPIC-202612-001",
+    "platform": "x",
+    "title": "上下文工程正在取代传统提示词工程，成为 Agent 稳定性的决定性瓶颈",
+    "summary": "Karpathy 复盘了过去一年构建多步 Agent 的核心教训：与其反复雕琢单条 System Prompt，不如把精力放在「每一步精确装配上下文、压缩噪声状态、明确工具返回契约」上。",
+    "whyItMatters": "非常适合作为产品经理与 AI 编程教学的核心框架，直接对应当前多 Agent 协作与长会话失忆痛点。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "上下文工程",
+      "Agent 稳定性",
+      "范式演进"
+    ],
+    "sourceUrl": "https://x.com/karpathy",
+    "publishedAt": "2026-12-20T11:30:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261220-019",
+    "creatorId": "AI-002",
+    "topicId": "TOPIC-202612-001",
+    "platform": "x",
+    "title": "跟进拆解 Karpathy「上下文工程」：普通开发者最容易漏掉的 3 个上下文装配环节",
+    "summary": "宝玉第一时间转译并点评了 Karpathy 关于 Context Engineering 的讨论，指出大家习惯把所有背景塞进一段超长提示词，真正提效的做法是按步骤动态裁剪历史消息、明确工具输出格式并隔离中间噪声。",
+    "whyItMatters": "把 Karpathy 的抽象概念翻译成中文开发者和产品经理可直接上手的实操对照表。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "上下文工程",
+      "Karpathy 解读",
+      "实操对照"
+    ],
+    "sourceUrl": "https://x.com/search?q=from%3Adotey%20Context%20Engineering",
+    "publishedAt": "2026-12-20T14:15:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261220-020",
+    "creatorId": "AI-020",
+    "topicId": "TOPIC-202612-001",
+    "platform": "x",
+    "title": "回应 Karpathy「上下文工程」：为什么生产级 Agent 的 80% 故障都出在上下文污染而非模型能力",
+    "summary": "Harrison Chase 呼应 Karpathy 的观点，结合 LangChain / LangGraph 的线上故障统计指出：工具返回冗长 JSON、错误轨迹未折叠以及多子任务共享同一上下文窗口，是导致 Agent 跑偏的首要原因。",
+    "whyItMatters": "用生产级 Agent 工程数据印证了上下文工程的实战价值，补齐了从概念到架构落地的最后一环。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "上下文工程",
+      "Agent 架构",
+      "生产实践"
+    ],
+    "sourceUrl": "https://x.com/search?q=from%3Ahwchase17%20context%20engineering",
+    "publishedAt": "2026-12-20T13:40:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261220-002",
+    "creatorId": "AI-002",
+    "platform": "x",
+    "title": "用「先定验收标准 + 分步规划 + 自主验证」三步法，让 AI 编程一次性交付率翻倍",
+    "summary": "宝玉结合近期高频使用终端 Coding Agent 的经验，总结出一套面向非纯底层程序员的协作规范：先写清验收测试与边界，再让模型写代码并跑真实渲染/接口自检。",
+    "whyItMatters": "可以直接拆成一篇高收藏率 AI 编程实战图文，也能直接复用为团队研发规范。",
+    "score": 5,
+    "domain": "ai-coding",
+    "tags": [
+      "AI 编程",
+      "验收驱动",
+      "实战工作流"
+    ],
+    "sourceUrl": "https://x.com/dotey",
+    "publishedAt": "2026-12-20T09:15:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261220-003",
+    "creatorId": "AI-003",
+    "platform": "jike",
+    "title": "把静态导航站升级为「策展画廊 + 情报流」：提升 AI 内容站复访率的 3 个设计细节",
+    "summary": "歸藏在即刻分享了近期改版个人 AI 精选站的视觉心得：纯黑 OLED 质感搭配高密度卡片能建立专业感，而「今日精选 + 随机抽卡 + 近期动态透出」则显著拉高了停留时长。",
+    "whyItMatters": "对 AI 自媒体做个人内容门户与私域工具站有极高参考价值，交互细节可直接借鉴。",
+    "score": 4,
+    "domain": "indie-product",
+    "tags": [
+      "产品设计",
+      "策展画廊",
+      "留存体验"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=%E6%AD%B8%E8%97%8F&type=USER",
+    "publishedAt": "2026-12-20T08:05:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261219-004",
+    "creatorId": "AI-008",
+    "topicId": "TOPIC-202612-002",
+    "platform": "x",
+    "title": "MCP 远程流式协议与只读信息源的最佳实践指南更新",
+    "summary": "Anthropic 工程团队整理了远程 Streamable HTTP MCP 服务的鉴权边界、压缩传输、分页游标与防提示词注入安全规范，强调外部资料只能作为只读数据输入。",
+    "whyItMatters": "给个人 AI Agent 接入外部信源（如 AIHOT、飞书、个人知识库）时的必读架构标准。",
+    "score": 5,
+    "domain": "tools-agent",
+    "tags": [
+      "MCP",
+      "Agent 安全",
+      "协议规范"
+    ],
+    "sourceUrl": "https://x.com/AnthropicAI",
+    "publishedAt": "2026-12-19T21:40:00+08:00",
+    "curatedAt": "2026-12-19"
+  },
+  {
+    "id": "INS-20261219-021",
+    "creatorId": "AI-004",
+    "topicId": "TOPIC-202612-002",
+    "platform": "x",
+    "title": "点评 Anthropic 新版 MCP 安全规范：为什么接入外部信源必须死守「只读数据隔离」",
+    "summary": "Simon Willison 针对 Anthropic 刚更新的远程 MCP 指南发表安全审视：当 Agent 同时具备「私有数据权限 + 外部不可信内容 + 外部写入能力」这三要素时极易触发提示词注入，只读边界绝不能松口。",
+    "whyItMatters": "直接给个人助理（Muse / 小豆等）接第三方信源划定了安全红线，避免被恶意网页内容劫持。",
+    "score": 5,
+    "domain": "tools-agent",
+    "tags": [
+      "MCP",
+      "提示词注入",
+      "安全边界"
+    ],
+    "sourceUrl": "https://x.com/search?q=from%3Asimonw%20MCP%20security",
+    "publishedAt": "2026-12-19T23:15:00+08:00",
+    "curatedAt": "2026-12-19"
+  },
+  {
+    "id": "INS-20261220-022",
+    "creatorId": "AI-032",
+    "topicId": "TOPIC-202612-002",
+    "platform": "jike",
+    "title": "实测按 Anthropic 新版远程 MCP 规范接入个人 Agent：3 个真实踩坑与稳态配置",
+    "summary": "特工宇宙在即刻跟进实测了远程 Streamable HTTP MCP 在多款个人常驻 Agent 上的表现，指出超时重试、gzip 压缩头和分页游标是最常见的断连原因，并附上了稳定巡检的配置要点。",
+    "whyItMatters": "补上了官方文档之外的一手接入排障经验，适合准备给个人 Agent 配远程 MCP 的用户直接避坑。",
+    "score": 4,
+    "domain": "tools-agent",
+    "tags": [
+      "MCP",
+      "实测排障",
+      "个人 Agent"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=%E7%89%B9%E5%B7%A5%E5%AE%87%E5%AE%99%20MCP&type=POST",
+    "publishedAt": "2026-12-20T09:50:00+08:00",
+    "curatedAt": "2026-12-20"
+  },
+  {
+    "id": "INS-20261219-005",
+    "creatorId": "AI-004",
+    "platform": "x",
+    "title": "轻量 CLI 工具 + 本地 SQLite/JSON：为什么 90% 的个人 AI 工作流不需要重型后端",
+    "summary": "Simon Willison 用一组实测案例说明，对个人知识库、信源监控和内容策展而言，静态 JSON + 定时脚本 + 边缘托管在稳定性和可维护性上远胜复杂微服务。",
+    "whyItMatters": "极简架构原则的绝佳背书，适合独立开发者和小团队避免过度设计。",
+    "score": 5,
+    "domain": "ai-coding",
+    "tags": [
+      "极简架构",
+      "CLI 工具",
+      "个人工作流"
+    ],
+    "sourceUrl": "https://x.com/simonw",
+    "publishedAt": "2026-12-19T16:20:00+08:00",
+    "curatedAt": "2026-12-19"
+  },
+  {
+    "id": "INS-20261219-006",
+    "creatorId": "AI-013",
+    "platform": "jike",
+    "title": "产品经理用 AI 编程做原型时，最容易踩的 4 个需求表达坑",
+    "summary": "黄叔在即刻复盘了学员用 AI 编程做产品的常见翻车点：一上来就塞太多功能、不给参考样板图、不做数据字段定义、写完不跑真实浏览器验收。",
+    "whyItMatters": "直接命中产品经理求职培训与 AI 编程入门痛点，非常适合做成专题课程案例。",
+    "score": 4,
+    "domain": "indie-product",
+    "tags": [
+      "产品经理",
+      "AI 编程避坑",
+      "原型验证"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=AI%E4%BA%A7%E5%93%81%E9%BB%84%E5%8F%94&type=USER",
+    "publishedAt": "2026-12-19T11:10:00+08:00",
+    "curatedAt": "2026-12-19"
+  },
+  {
+    "id": "INS-20261218-007",
+    "creatorId": "AI-023",
+    "platform": "x",
+    "title": "终端 Coding Agent 高效协作的 5 个隐藏习惯：从精简 CLAUDE.md 到子任务隔离",
+    "summary": "Boris Cherny 分享了团队内部高频使用的终端编程技巧：保持项目规则文件短小精悍、复杂调研交由只读子 Agent 隔离上下文、关键阶段及时压缩或交接。",
+    "whyItMatters": "一线工具作者亲授的提效心法，直接提升大型代码库里的 AI 编程命中率。",
+    "score": 5,
+    "domain": "ai-coding",
+    "tags": [
+      "Claude Code",
+      "上下文管理",
+      "工程技巧"
+    ],
+    "sourceUrl": "https://x.com/bcherny",
+    "publishedAt": "2026-12-18T22:00:00+08:00",
+    "curatedAt": "2026-12-18"
+  },
+  {
+    "id": "INS-20261218-008",
+    "creatorId": "AI-014",
+    "platform": "jike",
+    "title": "多模态视频与音乐模型的最新横评：创作者真正该关心的 3 个可控性指标",
+    "summary": "卡兹克对比了近期主流视频与音乐生成模型在镜头一致性、情绪节奏控制与二次编辑成本上的表现，指出「抽卡上限」之外「可控复现率」才是商用分水岭。",
+    "whyItMatters": "对 AI 视频、音乐与图文自媒体创作有极高选型指导价值。",
+    "score": 4,
+    "domain": "ai-media",
+    "tags": [
+      "多模态横评",
+      "AI 视频",
+      "创作可控性"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD%E5%8D%A1%E5%85%B9%E5%85%8B&type=USER",
+    "publishedAt": "2026-12-18T14:30:00+08:00",
+    "curatedAt": "2026-12-18"
+  },
+  {
+    "id": "INS-20261217-009",
+    "creatorId": "AI-010",
+    "platform": "x",
+    "title": "低成本推理架构优化：稀疏注意力与量化部署如何把日常 Agent 成本再降一个量级",
+    "summary": "DeepSeek 团队分享了长上下文推理的显存与延迟优化思路，使高吞吐量、全天候运行的后台信息筛选 Agent 具备极低的边际成本。",
+    "whyItMatters": "让个人开发者也能低成本跑起 7×24 小时情报筛选与内容摘要流水线。",
+    "score": 5,
+    "domain": "llm-research",
+    "tags": [
+      "推理优化",
+      "成本下降",
+      "开源模型"
+    ],
+    "sourceUrl": "https://x.com/deepseek_ai",
+    "publishedAt": "2026-12-17T19:45:00+08:00",
+    "curatedAt": "2026-12-17"
+  },
+  {
+    "id": "INS-20261217-010",
+    "creatorId": "AI-006",
+    "platform": "x",
+    "title": "独立开发 AI 小工具的冷启动闭环：先做垂直信息聚合，再长出高频付费功能",
+    "summary": "Orange AI 复盘了多款海外与国内 AI 小产品的起量路径：纯工具页很难自然留存，把垂直领域精选清单、案例库或情报流作为免费入口，转化率远高于硬推登录页。",
+    "whyItMatters": "直接印证「精选博主画廊 + 高价值情报」作为自媒体和独立产品增长入口的商业逻辑。",
+    "score": 4,
+    "domain": "indie-product",
+    "tags": [
+      "冷启动",
+      "独立开发",
+      "增长闭环"
+    ],
+    "sourceUrl": "https://x.com/oran_ge",
+    "publishedAt": "2026-12-17T10:15:00+08:00",
+    "curatedAt": "2026-12-17"
+  },
+  {
+    "id": "INS-20261216-011",
+    "creatorId": "AI-032",
+    "platform": "jike",
+    "title": "实测 6 款个人常驻型 AI Agent：后台定时任务与主动推送体验谁最稳？",
+    "summary": "特工宇宙在即刻发布了个人后台型 Agent 横评，重点对比了云端沙盒稳定性、外部 MCP 接入便利度、微信/移动端推送延迟及月度额度消耗。",
+    "whyItMatters": "对选型个人 AI 情报助手（含 Muse 与同类 Agent）有直接参考意义。",
+    "score": 5,
+    "domain": "tools-agent",
+    "tags": [
+      "个人 Agent",
+      "后台推送",
+      "横评"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=%E7%89%B9%E5%B7%A5%E5%AE%87%E5%AE%99&type=USER",
+    "publishedAt": "2026-12-16T18:20:00+08:00",
+    "curatedAt": "2026-12-16"
+  },
+  {
+    "id": "INS-20261215-012",
+    "creatorId": "AI-020",
+    "platform": "x",
+    "title": "Agent 评测体系建设：为什么「离线黄金集 + 线上失败回放」比单纯看跑分重要得多",
+    "summary": "Harrison Chase 总结了生产级 Agent 迭代经验：先沉淀 30 条真实业务边界用例做成回归集，每次调 Prompt 或换模型自动回归，才能避免改好一处崩三处。",
+    "whyItMatters": "适用于任何要长期运行的 AI 内容筛选、客服或自动化工作流。",
+    "score": 4,
+    "domain": "tools-agent",
+    "tags": [
+      "Agent 评测",
+      "回归测试",
+      "生产落地"
+    ],
+    "sourceUrl": "https://x.com/hwchase17",
+    "publishedAt": "2026-12-15T20:05:00+08:00",
+    "curatedAt": "2026-12-15"
+  },
+  {
+    "id": "INS-20261214-013",
+    "creatorId": "AI-016",
+    "platform": "jike",
+    "title": "写好风格化中文内容的关键：用结构化语义约束替代空泛的「请写得生动」",
+    "summary": "李继刚分享了最新一批中文写作提示词实验：把节奏、视角、比喻密度与禁用词写成显式结构规则，比堆砌形容词更能稳定产出有温度的中文表达。",
+    "whyItMatters": "对公众号、自媒体文案与 AI 写作模板调优极有启发。",
+    "score": 4,
+    "domain": "ai-media",
+    "tags": [
+      "中文写作",
+      "Prompt 设计",
+      "风格控制"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=%E6%9D%8E%E7%BB%A7%E5%88%9A&type=USER",
+    "publishedAt": "2026-12-14T15:00:00+08:00",
+    "curatedAt": "2026-12-14"
+  },
+  {
+    "id": "INS-20261213-014",
+    "creatorId": "AI-011",
+    "platform": "x",
+    "title": "多 Agent 并行改代码时的工作区隔离与代码审查工作流",
+    "summary": "Cursor 团队分享了多任务并行开发最佳实践：把调研、前端界面、测试脚本拆给独立工作区，主控端只聚焦架构验收与合并冲突处理。",
+    "whyItMatters": "大幅缩短从想法到可演示 MVP 的开发周期，适合全栈产品人。",
+    "score": 4,
+    "domain": "ai-coding",
+    "tags": [
+      "多 Agent 协作",
+      "并行开发",
+      "工程效率"
+    ],
+    "sourceUrl": "https://x.com/cursor_ai",
+    "publishedAt": "2026-12-13T17:30:00+08:00",
+    "curatedAt": "2026-12-13"
+  },
+  {
+    "id": "INS-20261212-015",
+    "creatorId": "AI-034",
+    "platform": "jike",
+    "title": "12 月 AI 应用增长观察：AI 编程、垂直情报聚合与音视频创作领跑留存榜",
+    "summary": "AI 产品榜披露近期应用数据：通用聊天套壳增速放缓，而深度嵌入工作流的编程工具、垂直信源策展站与创作型产品呈现出更高的月活留存。",
+    "whyItMatters": "验证了细分垂直内容策展 + 工具工作流的方向红利。",
+    "score": 4,
+    "domain": "indie-product",
+    "tags": [
+      "行业数据",
+      "应用留存",
+      "赛道观察"
+    ],
+    "sourceUrl": "https://web.okjike.com/search?keyword=AI%E4%BA%A7%E5%93%81%E6%A6%9C&type=USER",
+    "publishedAt": "2026-12-12T10:00:00+08:00",
+    "curatedAt": "2026-12-12"
+  }
+]

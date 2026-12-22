@@ -1,0 +1,33 @@
+{
+  "name": "ai-creators-vault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-exports.mjs && vite",
+    "build": "node scripts/validate-data.mjs && node scripts/build-exports.mjs && tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "validate:data": "node scripts/validate-data.mjs",
+    "export:data": "node scripts/build-exports.mjs",
+    "sync:x": "node scripts/sync-x-profiles.mjs",
+    "sync:rss": "node scripts/sync-rss.mjs",
+    "import:csv": "node scripts/import-creators.mjs",
+    "add:insight": "node scripts/add-insight.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

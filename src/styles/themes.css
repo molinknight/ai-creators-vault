@@ -1,0 +1,705 @@
+@import "tailwindcss";
+
+:root,
+html[data-theme="oled"] {
+  /* 暗夜模式：零色偏纯黑 OLED 展墙 + 鸢尾靛紫（现代 AI 策展风） */
+  --bg-page: #000000;
+  --bg-elevated: rgba(8, 8, 10, 0.85);
+  --bg-card: rgba(14, 14, 16, 0.94);
+  --bg-card-hover: rgba(20, 20, 23, 0.98);
+  --bg-card-footer: rgba(255, 255, 255, 0.022);
+  --bg-subtle: rgba(255, 255, 255, 0.055);
+  --bg-subtle-hover: rgba(255, 255, 255, 0.1);
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent-primary: #9fa8ff;
+  --accent-secondary: #9fa8ff;
+  --accent-cta: #fafafa;
+  --accent-cta-text: #09090b;
+  --badge-entity-bg: rgba(255, 255, 255, 0.06);
+  --badge-entity-border: rgba(255, 255, 255, 0.13);
+  --badge-entity-text: #d4d4d8;
+  /* 四档徽标：统一轻透描边胶囊，头部配金属鎏金渐变与柔光突出第一层级 */
+  --tier-top-bg: linear-gradient(135deg, rgba(251, 191, 36, 0.24) 0%, rgba(245, 158, 11, 0.14) 100%);
+  --tier-top-border: rgba(251, 191, 36, 0.58);
+  --tier-top-text: #fcd34d;
+  --tier-top-shadow: 0 0 14px -3px rgba(251, 191, 36, 0.38);
+  --tier-featured-bg: rgba(129, 140, 248, 0.14);
+  --tier-featured-border: rgba(129, 140, 248, 0.34);
+  --tier-featured-text: #a5b4fc;
+  --tier-rising-bg: rgba(251, 113, 133, 0.13);
+  --tier-rising-border: rgba(251, 113, 133, 0.34);
+  --tier-rising-text: #fb7185;
+  --tier-grassroots-bg: rgba(52, 211, 153, 0.12);
+  --tier-grassroots-border: rgba(52, 211, 153, 0.3);
+  --tier-grassroots-text: #6ee7b7;
+  /* 头像与卡片六色柔和外环与鼠标跟随晕染色盘（RGB 三元组，暗夜高通透度） */
+  --ring-0: #e6c687;
+  --ring-0-rgb: 230, 198, 135;
+  --ring-1: #a5b4fc;
+  --ring-1-rgb: 165, 180, 252;
+  --ring-2: #6ee7b7;
+  --ring-2-rgb: 110, 231, 183;
+  --ring-3: #fb7185;
+  --ring-3-rgb: 251, 113, 133;
+  --ring-4: #7dd3fc;
+  --ring-4-rgb: 125, 211, 252;
+  --ring-5: #fcd34d;
+  --ring-5-rgb: 252, 211, 77;
+  --spotlight-color: rgba(159, 168, 255, 0.1);
+  --glow-left: radial-gradient(ellipse 50% 36% at 15% 6%, rgba(129, 140, 248, 0.085), transparent 68%);
+  --glow-right: radial-gradient(ellipse 46% 34% at 86% 10%, rgba(255, 255, 255, 0.045), transparent 68%);
+  --shadow-card: 0 18px 42px -22px rgba(0, 0, 0, 0.95), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --shadow-card-hover: 0 28px 56px -16px rgba(0, 0, 0, 1), 0 0 0 1px rgba(159, 168, 255, 0.34), 0 0 32px -8px rgba(159, 168, 255, 0.22);
+  --drawer-bg: #0a0a0c;
+  --banner-grid-color: rgba(255, 255, 255, 0.065);
+  --banner-llm: linear-gradient(135deg, #111113 0%, #191a1d 55%, #151719 100%);
+  --banner-coding: linear-gradient(135deg, #121115 0%, #1b1a20 55%, #16161c 100%);
+  --banner-product: linear-gradient(135deg, #0f1413 0%, #161f1d 55%, #131b1a 100%);
+  --banner-media: linear-gradient(135deg, #141212 0%, #1e1b1b 55%, #181617 100%);
+  --banner-agent: linear-gradient(135deg, #111216 0%, #191b22 55%, #15171d 100%);
+  --banner-business: linear-gradient(135deg, #111412 0%, #181f1a 55%, #191b16 100%);
+  --banner-org: linear-gradient(135deg, #111213 0%, #1b1c1e 55%, #161719 100%);
+}
+
+html[data-theme="light"] {
+  /* 浅色模式：温润画廊纸白 + 墨黑 × 鸢尾靛紫（冷暖互补现代策展风） */
+  --bg-page: #f6f5f2;
+  --bg-elevated: rgba(246, 245, 242, 0.86);
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --bg-card-footer: rgba(20, 20, 19, 0.022);
+  --bg-subtle: rgba(20, 20, 19, 0.045);
+  --bg-subtle-hover: rgba(20, 20, 19, 0.085);
+  --border-subtle: rgba(20, 20, 19, 0.075);
+  --border-strong: rgba(20, 20, 19, 0.16);
+  --text-primary: #141413;
+  --text-secondary: #52524e;
+  --text-muted: #7e7d78;
+  --accent-primary: #4f46e5;
+  --accent-secondary: #4f46e5;
+  --accent-cta: #141413;
+  --accent-cta-text: #ffffff;
+  --badge-entity-bg: rgba(20, 20, 19, 0.045);
+  --badge-entity-border: rgba(20, 20, 19, 0.1);
+  --badge-entity-text: #3f3f3c;
+  /* 四档徽标：与精选/实战/素人宝藏保持同源极简轻透质感，浅色头部采用纯净亮琥珀金（去掉泥棕与廉价黄渐变） */
+  --tier-top-bg: #fffbeb;
+  --tier-top-border: rgba(217, 119, 6, 0.34);
+  --tier-top-text: #c26a06;
+  --tier-top-shadow: 0 1px 3px rgba(217, 119, 6, 0.12);
+  --tier-featured-bg: rgba(79, 70, 229, 0.085);
+  --tier-featured-border: rgba(79, 70, 229, 0.24);
+  --tier-featured-text: #4338ca;
+  --tier-rising-bg: rgba(220, 38, 38, 0.08);
+  --tier-rising-border: rgba(220, 38, 38, 0.24);
+  --tier-rising-text: #dc2626;
+  --tier-grassroots-bg: rgba(5, 150, 105, 0.085);
+  --tier-grassroots-border: rgba(5, 150, 105, 0.24);
+  --tier-grassroots-text: #047857;
+  /* 头像与卡片六色柔和外环与鼠标跟随晕染色盘（RGB 三元组，浅色温润度） */
+  --ring-0: #c59643;
+  --ring-0-rgb: 197, 150, 67;
+  --ring-1: #6366f1;
+  --ring-1-rgb: 99, 102, 241;
+  --ring-2: #10b981;
+  --ring-2-rgb: 16, 185, 129;
+  --ring-3: #e11d48;
+  --ring-3-rgb: 225, 29, 72;
+  --ring-4: #0284c7;
+  --ring-4-rgb: 2, 132, 199;
+  --ring-5: #d97706;
+  --ring-5-rgb: 217, 119, 6;
+  --spotlight-color: rgba(79, 70, 229, 0.075);
+  --glow-left: radial-gradient(ellipse 52% 40% at 14% 4%, rgba(79, 70, 229, 0.07), transparent 68%);
+  --glow-right: radial-gradient(ellipse 52% 40% at 86% 8%, rgba(129, 140, 248, 0.075), transparent 68%);
+  --shadow-card: 0 12px 30px -20px rgba(20, 20, 19, 0.13), 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-card-hover: 0 26px 52px -18px rgba(20, 20, 19, 0.22), 0 0 0 1px rgba(79, 70, 229, 0.28), 0 10px 24px -12px rgba(79, 70, 229, 0.18);
+  --drawer-bg: #ffffff;
+  --banner-grid-color: rgba(20, 20, 19, 0.05);
+  --banner-llm: linear-gradient(135deg, #eceae4 0%, #e6eae7 52%, #efeae0 100%);
+  --banner-coding: linear-gradient(135deg, #ebe9ef 0%, #eae8f0 52%, #f0ece6 100%);
+  --banner-product: linear-gradient(135deg, #e3eee9 0%, #e7efec 55%, #f0eee8 100%);
+  --banner-media: linear-gradient(135deg, #f2eae2 0%, #f1e8e4 52%, #f1ede6 100%);
+  --banner-agent: linear-gradient(135deg, #eae9ee 0%, #e6eceb 52%, #efede7 100%);
+  --banner-business: linear-gradient(135deg, #e7efe6 0%, #eef0e4 52%, #f2ece0 100%);
+  --banner-org: linear-gradient(135deg, #e8e7e4 0%, #e4e8e7 55%, #eeece7 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  background-image: var(--glow-left), var(--glow-right);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "PingFang SC",
+    "Hiragino Sans GB", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (hover: none) {
+  .vault-card:hover {
+    transform: none;
+  }
+  .vault-card:hover .avatar-ring-wrap {
+    transform: none;
+  }
+  .vault-card:hover .card-ambient-glow,
+  .spotlight-interactive:hover::before {
+    opacity: 0;
+  }
+}
+
+.vault-card {
+  --card-accent-rgb: 197, 150, 67;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(14px);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease,
+    box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.25s ease;
+}
+
+.vault-card:hover {
+  background: var(--bg-card-hover);
+  border-color: rgba(var(--card-accent-rgb), 0.45);
+  box-shadow: 0 16px 36px -6px rgba(var(--card-accent-rgb), 0.18),
+    0 4px 14px -2px rgba(var(--card-accent-rgb), 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transform: translateY(-4px);
+}
+
+html[data-theme="oled"] .vault-card:hover {
+  box-shadow: 0 0 0 1px rgba(var(--card-accent-rgb), 0.32),
+    0 16px 36px -6px rgba(var(--card-accent-rgb), 0.18);
+}
+
+/* 跟随鼠标的整卡底层主题色径向晕染 */
+.card-ambient-glow {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  background: radial-gradient(
+    circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(var(--card-accent-rgb), 0.14) 0%,
+    transparent 65%
+  );
+}
+
+html[data-theme="oled"] .card-ambient-glow {
+  background: radial-gradient(
+    circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(var(--card-accent-rgb), 0.22) 0%,
+    transparent 65%
+  );
+}
+
+.vault-card:hover .card-ambient-glow {
+  opacity: 1;
+}
+
+/* 跟随鼠标的第二层柔和 Spotlight 高光 */
+.spotlight-interactive::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    var(--spotlight-color),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.spotlight-interactive:hover::before {
+  opacity: 1;
+}
+
+/* 头像弹性微弹 + 彩环光晕爆发 */
+.avatar-ring-wrap {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.3s ease;
+}
+
+.vault-card:hover .avatar-ring-wrap {
+  transform: scale(1.1) translateY(-2px);
+}
+
+/* 悬停卡片时背景板微提亮 */
+.vault-card:hover .banner-surface {
+  filter: brightness(1.06);
+}
+
+/* 顶部 Hero 独立展台大容器（黑金香槟 × 翡翠墨玉双主题适配） */
+.hero-stage {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(20, 20, 19, 0.075);
+  box-shadow: 0 24px 56px -28px rgba(20, 20, 19, 0.14),
+    0 2px 8px -2px rgba(20, 20, 19, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+}
+
+.hero-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 46% 70% at 88% 20%, rgba(79, 70, 229, 0.06), transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 85%, rgba(124, 58, 237, 0.05), transparent 70%);
+  pointer-events: none;
+}
+
+html[data-theme="oled"] .hero-stage {
+  background: rgba(13, 13, 15, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.095);
+  box-shadow: 0 28px 64px -24px rgba(0, 0, 0, 0.96),
+    inset 0 1px 0 rgba(159, 168, 255, 0.14);
+}
+
+html[data-theme="oled"] .hero-stage::before {
+  background: radial-gradient(ellipse 48% 72% at 88% 20%, rgba(129, 140, 248, 0.09), transparent 70%),
+    radial-gradient(ellipse 42% 62% at 10% 85%, rgba(255, 255, 255, 0.035), transparent 70%);
+}
+
+.banner-surface {
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(var(--banner-grid-color) 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
+  pointer-events: none;
+}
+
+.banner-surface::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  bottom: -40px;
+  width: 150px;
+  height: 150px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.gacha-btn {
+  background: var(--text-primary);
+  color: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 6px 18px -8px rgba(20, 20, 19, 0.32);
+}
+
+.gacha-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.gacha-btn:active {
+  transform: scale(0.97);
+}
+
+html[data-theme="oled"] .gacha-btn {
+  background: rgba(159, 168, 255, 0.14);
+  color: #d8dcff;
+  border: 1px solid rgba(159, 168, 255, 0.4);
+  box-shadow: 0 0 18px -6px rgba(129, 140, 248, 0.34);
+}
+
+html[data-theme="oled"] .gacha-btn:hover {
+  background: rgba(159, 168, 255, 0.22);
+}
+
+/* ===== 卡片与列表通用操作按钮（双主题统一鸢尾靛紫品牌秩序） ===== */
+.btn-visit-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 9999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  /* 大面积控件走墨黑中性，鸢尾靛紫只用于 @handle 与图标等小面积点缀 */
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-visit-primary:hover {
+  background: #141413;
+  border-color: #141413;
+  color: #ffffff;
+  box-shadow: 0 4px 14px -4px rgba(20, 20, 19, 0.32);
+  transform: translateY(-1px);
+}
+
+html[data-theme="oled"] .btn-visit-primary {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e4e4e7;
+}
+
+html[data-theme="oled"] .btn-visit-primary:hover {
+  background: #fafafa;
+  border-color: #fafafa;
+  color: #09090b;
+  box-shadow: 0 4px 14px -4px rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.btn-inspect-profile {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 9999px;
+  padding: 5px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--text-secondary);
+  transition: color 0.15s ease;
+}
+
+.btn-inspect-profile:hover {
+  color: var(--text-primary);
+}
+
+@media (hover: none) {
+  .btn-visit-primary:hover {
+    transform: none;
+  }
+  .btn-visit-primary:active {
+    transform: scale(0.95);
+  }
+}
+
+.archived-grayscale {
+  filter: grayscale(100%);
+  opacity: 0.78;
+}
+
+.archived-grayscale:hover {
+  opacity: 0.95;
+}
+
+/* ===== 精致微动效系统（黑金香槟 × 翡翠墨玉） ===== */
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+.live-pulse {
+  animation: pulse-dot 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes gacha-glow {
+  0%, 100% {
+    box-shadow: 0 0 36px -4px rgba(79, 70, 229, 0.34), 0 0 80px -16px rgba(124, 58, 237, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 48px 0px rgba(159, 168, 255, 0.48), 0 0 96px -10px rgba(79, 70, 229, 0.3);
+  }
+}
+
+.gacha-winner {
+  animation: gacha-glow 2.4s ease-in-out infinite;
+}
+
+/* 1. 主标题流动流光渐变（墨黑/纯白中掠过鸢尾靛紫微光） */
+@keyframes title-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-title-gradient {
+  background: linear-gradient(
+    100deg,
+    #141413 0%,
+    #141413 30%,
+    #4f46e5 48%,
+    #7c3aed 55%,
+    #141413 72%,
+    #141413 100%
+  );
+  background-size: 260% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: title-shimmer 6s ease-in-out infinite;
+}
+
+html[data-theme="oled"] .hero-title-gradient {
+  background: linear-gradient(
+    100deg,
+    #fafafa 0%,
+    #fafafa 30%,
+    #9fa8ff 48%,
+    #c4b5fd 55%,
+    #fafafa 72%,
+    #fafafa 100%
+  );
+  background-size: 260% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: title-shimmer 6s ease-in-out infinite;
+}
+
+/* 2. KPI 卡片顶部香槟金细流光扫描线 */
+@keyframes kpi-beam-sweep {
+  0% {
+    transform: translateX(-110%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(320%);
+    opacity: 0;
+  }
+}
+
+.kpi-shimmer-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-shimmer-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 34%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(79, 70, 229, 0.82) 50%,
+    transparent 100%
+  );
+  animation: kpi-beam-sweep 4.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+
+html[data-theme="oled"] .kpi-shimmer-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(159, 168, 255, 0.9) 50%,
+    transparent 100%
+  );
+}
+
+/* 3. 今日精选 Spotlight 胶囊斜向玻璃反光扫光 */
+@keyframes pill-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+  }
+  38%, 100% {
+    transform: translateX(320%) skewX(-24deg);
+  }
+}
+
+.spotlight-pill {
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 100%
+  );
+  animation: pill-sheen 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+html[data-theme="oled"] .spotlight-pill::after {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 100%
+  );
+}
+
+@keyframes star-twinkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.16) rotate(14deg);
+    opacity: 1;
+  }
+}
+
+.star-twinkle {
+  animation: star-twinkle 3.4s ease-in-out infinite;
+}
+
+@keyframes fade-up-soft {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up-soft 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes drawer-slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes drawer-slide-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: drawer-slide-in 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (max-width: 639px) {
+  .animate-drawer-in {
+    animation: drawer-slide-up 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes modal-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-pop-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-backdrop-in {
+  animation: backdrop-in 0.2s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title-gradient,
+  .kpi-shimmer-card::before,
+  .spotlight-pill::after,
+  .star-twinkle,
+  .live-pulse,
+  .gacha-winner,
+  .animate-fade-up,
+  .animate-drawer-in,
+  .animate-modal-in,
+  .animate-backdrop-in {
+    animation: none !important;
+  }
+}
